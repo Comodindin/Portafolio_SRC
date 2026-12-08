@@ -254,9 +254,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // ?perfil=ux | games | animation | design reorders what a recruiter sees first.
     // The choice lasts for the visit, so it survives a trip to a case study and back.
     const PROFILES = {
-        ux: { lead: 'heroLeadUx', cards: ['geografias', 'vitalia', 'laf', 'echoes', 'identidad', 'resource'] },
-        games: { lead: 'heroLeadGames', cards: ['echoes', 'resource', 'geografias', 'vitalia', 'identidad', 'laf'] },
-        animation: { lead: 'heroLeadAnim', cards: ['identidad', 'echoes', 'resource', 'vitalia', 'geografias', 'laf'], sections: ['work', 'freelance', 'experience'] },
+        ux: { lead: 'heroLeadUx', cards: ['geografias', 'vitalia', 'reuno', 'laf', 'echoes', 'identidad', 'resource'] },
+        games: { lead: 'heroLeadGames', cards: ['echoes', 'resource', 'geografias', 'vitalia', 'reuno', 'identidad', 'laf'] },
+        animation: { lead: 'heroLeadAnim', cards: ['identidad', 'echoes', 'resource', 'vitalia', 'geografias', 'reuno', 'laf'], sections: ['work', 'freelance', 'experience'] },
         design: { lead: 'heroLeadDesign', sections: ['experience', 'freelance', 'work'] }
     };
     const ALIASES = { juegos: 'games', animacion: 'animation', diseno: 'design', 'diseño': 'design' };
